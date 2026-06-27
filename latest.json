@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.0",
+    "notes":  "See the release notes.",
+    "pub_date":  "2026-06-27T19:27:55Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeHQ0UUVFYXJObTVSKzFuRzBoN3VGYk1WQ1JaMTdLUTlNVEpDRlhhTDdMeTdxcHJtS09FdnR2N1FBU3BPTjRZNUVGQzh3WlhqN1BxVExVcnVZTzlxY0lUclpaS2xXN3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgyNTg4MjU2CWZpbGU6aGhub3Rlc18wLjEuMF94NjQtc2V0dXAuZXhlCmZ2eEVBUlpUQmR6WkMzUkVHOW55SWFTSXNBMkp3VU5HRjRKSGZmeGgxMXI4MkJmTS83UlRWQlZzTVF3cnM3Sm5XWHg4NFI3a0F5VTBHY2VCenlrMENRPT0K",
+                                             "url":  "https://github.com/kgaurav29-git/hhnotes-releases/releases/download/v0.1.0/hhnotes_0.1.0_x64-setup.exe"
+                                         }
+                  }
+}
